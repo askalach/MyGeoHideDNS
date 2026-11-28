@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-11-27 08:26 UTC
+# Дата сборки: 2026-11-28 08:35 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -857,6 +857,7 @@
 0.0.0.0 ad.quickapp.hybrid.xiaomi.com
 0.0.0.0 ad.rus.xiaomi.com
 0.0.0.0 ad.xiaomi.com
+0.0.0.0 ad.xiaomi.com.mgslb.com
 0.0.0.0 adevents.msn.com
 0.0.0.0 adlog.vivo.com
 0.0.0.0 adlog.vivo.com.cn
@@ -893,6 +894,7 @@
 0.0.0.0 adsfs.oppomobile.com
 0.0.0.0 adstore.response.gcp.eastus.trafficmanager.net
 0.0.0.0 adsyndication.msn.com
+0.0.0.0 adsyndication.msn.com.nsatc.net
 0.0.0.0 adv.l7.34.sec.miui.com
 0.0.0.0 adv.sec.intl.miui.com
 0.0.0.0 adv.sec.miui.com
@@ -900,6 +902,7 @@
 0.0.0.0 advertising.jp.msn.com
 0.0.0.0 advertising.microsoft.com
 0.0.0.0 advp.apple.com
+0.0.0.0 adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-ads-fr.heytapmobile.com
 0.0.0.0 adx-ads-ru.heytapmobile.com
 0.0.0.0 adx-ads.realmemobile.com
@@ -909,6 +912,7 @@
 0.0.0.0 adx-op-in.heytapmobile.com
 0.0.0.0 adx-op-ru.heytapmobile.com
 0.0.0.0 adx-op-sg.heytapmobile.com
+0.0.0.0 adx-u-fr.heytapmobile.com
 0.0.0.0 adx-u-in-heytapmobile-a-9ae47.in-s01.cngw.heytapmobile.com
 0.0.0.0 adx-u-in.heytapmobile.com
 0.0.0.0 adx-u-ru.heytapmobile.com
@@ -1087,7 +1091,6 @@
 0.0.0.0 bingads.trafficmanager.net
 0.0.0.0 bldr.mkt.samsung.com
 0.0.0.0 books-analytics-events.apple.com
-0.0.0.0 books-analytics-events.news.apple-dns.net
 0.0.0.0 bossadmin.pandora.xiaomi.com
 0.0.0.0 box.pandora.xiaomi.com
 0.0.0.0 bpu.samsungelectronics.com
@@ -1104,6 +1107,7 @@
 0.0.0.0 browser-api-id.heytapmobile.com
 0.0.0.0 browser-api-in.heytapmobile.com
 0.0.0.0 browser-api-my.heytapmobile.com
+0.0.0.0 browser-api-nz.heytapmobile.com
 0.0.0.0 browser-api-ph.heytapmobile.com
 0.0.0.0 browser-api-ru.heytapmobile.com
 0.0.0.0 browser-api-th.heytapmobile.com
@@ -1166,6 +1170,7 @@
 0.0.0.0 c1.microsoft.com
 0.0.0.0 c3-bgp.pandora.xiaomi.com
 0.0.0.0 c3mini.pandora.xiaomi.com
+0.0.0.0 c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 0.0.0.0 ca.tv.global.mi.com
 0.0.0.0 cac-visio-telemetry.officeapps.live.com
 0.0.0.0 cache.datamart.windows.com
@@ -1361,6 +1366,7 @@
 0.0.0.0 conf-in-dc.heytapmobile.com
 0.0.0.0 conf-sg-dc.heytapdl.com
 0.0.0.0 confiant.msn.com
+0.0.0.0 config.fp.measure.office.com.homeonair.net
 0.0.0.0 conn-service-cn-03.allawntech.com
 0.0.0.0 conn-service-cn-04.allawntech.com
 0.0.0.0 conn-service-cn-05.allawntech.com
@@ -1479,6 +1485,9 @@
 0.0.0.0 eap-log-sg.allawnos.com
 0.0.0.0 eaus2watcab01.blob.core.windows.net
 0.0.0.0 eaus2watcab02.blob.core.windows.net
+0.0.0.0 ecs.nel.measure.office.net.edf.fr
+0.0.0.0 ecs.nel.measure.office.net.grt.edf.fr
+0.0.0.0 ecs.nel.measure.office.net.homeonair.net
 0.0.0.0 eg.tv.global.mi.com
 0.0.0.0 ehg-samsungusa.hitbox.com
 0.0.0.0 emq.xmpush.xiaomi.com
@@ -1494,6 +1503,7 @@
 0.0.0.0 eu-domaincfg.vivoglobal.com
 0.0.0.0 eu-errup.vivoglobal.com
 0.0.0.0 eu-monitor-stsdk.vivoglobal.com
+0.0.0.0 eu-nrt-stsdk.vivoglobal.com
 0.0.0.0 eu-onrt-stsdk.vivoglobal.com
 0.0.0.0 eu-ort-stsdk.vivoglobal.com
 0.0.0.0 eu-p.vivoglobal.com
@@ -1520,7 +1530,6 @@
 0.0.0.0 eurppc-word-telemetry.officeapps.live.com
 0.0.0.0 event-tracking.samsung.com
 0.0.0.0 events-sandbox.data.microsoft.com
-0.0.0.0 events-sandbox.data.msn.cn
 0.0.0.0 events-sandbox.data.msn.com
 0.0.0.0 events.data.microsoft.com
 0.0.0.0 events.data.msn.cn
@@ -1533,6 +1542,8 @@
 0.0.0.0 ex-romsp-unifyconfig.vivoglobal.com
 0.0.0.0 excel-telemetry.officeapps.live.com
 0.0.0.0 excel-telemetry.wac.trafficmanager.net
+0.0.0.0 excelonline.nel.measure.office.net.homeonair.net
+0.0.0.0 exo.nel.measure.office.net.homeonair.net
 0.0.0.0 experiments.apple.com
 0.0.0.0 experiments.apple.com.edgekey.net
 0.0.0.0 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
@@ -1554,7 +1565,6 @@
 0.0.0.0 feedback.miui.com
 0.0.0.0 feedback.search.microsoft.com
 0.0.0.0 feedbackws.fe.apple-dns.cn
-0.0.0.0 feedbackws.fe.apple-dns.net
 0.0.0.0 feedbackws.fe2.apple-dns.net
 0.0.0.0 feedbackws.icloud.com
 0.0.0.0 feedbackws.icloud.com.cn
@@ -1634,6 +1644,7 @@
 0.0.0.0 hizonetech.com
 0.0.0.0 hk-tracker.trafficmanager.net
 0.0.0.0 hk.tv.global.mi.com
+0.0.0.0 hme-live-loganalytics-namespace.servicebus.windows.net
 0.0.0.0 hme-uat-loganalytics-namespace.servicebus.windows.net
 0.0.0.0 hook.gitv.pandora.xiaomi.com
 0.0.0.0 hot.browser.intl.miui.com
@@ -1788,6 +1799,7 @@
 0.0.0.0 it.tv.global.mi.com
 0.0.0.0 js.cdn.applicationinsights.io
 0.0.0.0 js.monitor.azure.com
+0.0.0.0 js.monitor.azure.com.homeonair.net
 0.0.0.0 js0.cdn.applicationinsights.io
 0.0.0.0 js0.tst.applicationinsights.io
 0.0.0.0 js1.cdn.applicationinsights.io
@@ -1801,7 +1813,6 @@
 0.0.0.0 jupiter.sys.miui.com
 0.0.0.0 k-ring-fallback.msedge.net
 0.0.0.0 k-ring.msedge.net
-0.0.0.0 keyniusprod-events.trafficmanager.net
 0.0.0.0 kg-legacy-analytics.servicebus.windows.net
 0.0.0.0 kpu.samsungelectronics.com
 0.0.0.0 kuyun.com
@@ -1852,6 +1863,7 @@
 0.0.0.0 lp.smartbusiness.samsung.com
 0.0.0.0 lxcdn.dl.files.xiaomi.net
 0.0.0.0 m.beehive.in.intl.miui.com
+0.0.0.0 m365cdn.nel.measure.office.net.homeonair.net
 0.0.0.0 mantual.pandora.xiaomi.com
 0.0.0.0 marketing.services.apple
 0.0.0.0 matomo.samsungsdibs.at
@@ -2059,7 +2071,6 @@
 0.0.0.0 nmetrics.samsungmobile.com
 0.0.0.0 noc-visio-telemetry.officeapps.live.com
 0.0.0.0 notes-analytics-events.apple.com
-0.0.0.0 notes-analytics-events.news.apple-dns.net
 0.0.0.0 notice.game.xiaomi.com
 0.0.0.0 o.xbox.com
 0.0.0.0 o2o.api.xiaomi.com
@@ -2116,6 +2127,7 @@
 0.0.0.0 omes-sec.heytapmobi.com
 0.0.0.0 omes-sec.heytapmobile.com
 0.0.0.0 oms-analytics.trafficmanager.net
+0.0.0.0 onenoteonline.nel.measure.office.net.homeonair.net
 0.0.0.0 onrt-stsdk.vivoglobal.com
 0.0.0.0 oop-installer-gl.heytapmobile.com
 0.0.0.0 opay.heytapmobile.com
@@ -2160,7 +2172,8 @@
 0.0.0.0 performance-partners.apple.com
 0.0.0.0 pgtbr1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtbr2-excel-telemetry-vip.officeapps.live.com
-0.0.0.0 pgtca1-powerpoint-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtbr2-word-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtca1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-word-telemetry-vip.officeapps.live.com
@@ -2174,8 +2187,9 @@
 0.0.0.0 pgteu4-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu4-word-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu5-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgteu5-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu5-word-telemetry-vip.officeapps.live.com
-0.0.0.0 pgtmx1-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-word-telemetry-vip.officeapps.live.com
@@ -2226,14 +2240,12 @@
 0.0.0.0 preview.msn.com
 0.0.0.0 privacy.miui.com
 0.0.0.0 prod-app-analytics-event-gateway.v.aaplimg.com
-0.0.0.0 prod-eh-v1-analytics.servicebus.windows.net
 0.0.0.0 prod-event-relay-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-books-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-notes-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-sports-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-stocks-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-weather-api.v.aaplimg.com
-0.0.0.0 prod-event-relay-web-api.v.aaplimg.com
 0.0.0.0 prod-eventhub-analytics.servicebus.windows.net
 0.0.0.0 prod-iwork-events.v.aaplimg.com
 0.0.0.0 prod-news-notification-events.v.aaplimg.com
@@ -2329,6 +2341,7 @@
 0.0.0.0 ru-prt-stsdk.vivoglobal.com
 0.0.0.0 ru-register.xmpush.global.xiaomi.com
 0.0.0.0 ru-romsp-unifyconfig.vivoglobal.com
+0.0.0.0 ru-rt-stsdk.vivoglobal.com
 0.0.0.0 ru-st-exappupgrade.vivoglobal.com
 0.0.0.0 ru-st-sl.vivoglobal.com
 0.0.0.0 ru-stsdk.vivoglobal.com
@@ -2369,7 +2382,6 @@
 0.0.0.0 samsung.ecorebates.com
 0.0.0.0 samsung.telemetry.eyeo.com
 0.0.0.0 samsungacr.com
-0.0.0.0 samsungadhub.com
 0.0.0.0 samsungads.adsmeasurement.com
 0.0.0.0 samsungads.com
 0.0.0.0 samsungafrica.demdex.net
@@ -2511,6 +2523,7 @@
 0.0.0.0 smoot-feedback.v.aaplimg.com
 0.0.0.0 sms-ads-in.heytapmobile.com
 0.0.0.0 sms-ads-ru.heytapmobile.com
+0.0.0.0 spo.nel.measure.office.net.homeonair.net
 0.0.0.0 spynet2.microsoft.com
 0.0.0.0 spynetalt.microsoft.com
 0.0.0.0 srtb.msn.com
@@ -2546,7 +2559,6 @@
 0.0.0.0 sticker-service-in.allawnos.com
 0.0.0.0 stjjp.msn.com
 0.0.0.0 stocks-analytics-events.apple.com
-0.0.0.0 stocks-analytics-events.news.apple-dns.net
 0.0.0.0 storedl1.nearme.com.cn
 0.0.0.0 storedl3f.nearme.com.cn
 0.0.0.0 storedl4f.nearme.com.cn
@@ -2573,6 +2585,7 @@
 0.0.0.0 t7.market.xiaomi.com
 0.0.0.0 target-us.samsung.com
 0.0.0.0 teams-events-data.trafficmanager.net
+0.0.0.0 teams.nel.measure.office.net.homeonair.net
 0.0.0.0 telecommandsvc.microsoft.com
 0.0.0.0 telem-edge.smartscreen.microsoft.com
 0.0.0.0 telemetry-lcp.trafficmanager.net
@@ -2669,8 +2682,11 @@
 0.0.0.0 ums-telemetry-cn.heytapmobi.com
 0.0.0.0 update.avlyun.sec.miui.com
 0.0.0.0 upgrade.pandora.xiaomi.com
+0.0.0.0 upload.fp.measure.office.com.homeonair.net
+0.0.0.0 upload2.fp.measure.office.com.homeonair.net
 0.0.0.0 upu.samsungelectronics.com
 0.0.0.0 ureca.samsungapps.com
+0.0.0.0 us-mesh-events-data-leafs.trafficmanager.net
 0.0.0.0 us-report.gras.samsungdm.com
 0.0.0.0 us.ekatox.com
 0.0.0.0 us.tv.global.mi.com
@@ -2717,7 +2733,6 @@
 0.0.0.0 watsoncab.trafficmanager.net
 0.0.0.0 wayfinderanalytics.servicebus.windows.net
 0.0.0.0 weather-analytics-events.apple.com
-0.0.0.0 weather-analytics-events.news.apple-dns.net
 0.0.0.0 weus2watcab01.blob.core.windows.net
 0.0.0.0 weus2watcab02.blob.core.windows.net
 0.0.0.0 win-global-asimov-leafs-events-data.trafficmanager.net
