@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-12-05 08:39 UTC
+# Дата сборки: 2026-12-08 11:31 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -1366,27 +1366,6 @@
 0.0.0.0 conf-in-dc.heytapmobile.com
 0.0.0.0 conf-sg-dc.heytapdl.com
 0.0.0.0 confiant.msn.com
-0.0.0.0 conn-service-cn-03.allawntech.com
-0.0.0.0 conn-service-cn-04.allawntech.com
-0.0.0.0 conn-service-cn-05.allawntech.com
-0.0.0.0 conn-service-cn-07.allawntech.com
-0.0.0.0 conn-service-cn-08.allawntech.com
-0.0.0.0 conn-service-eu-03.allawnos.com
-0.0.0.0 conn-service-eu-04.allawnos.com
-0.0.0.0 conn-service-eu-05.allawnos.com
-0.0.0.0 conn-service-eu-07.allawnos.com
-0.0.0.0 conn-service-eu-08.allawnos.com
-0.0.0.0 conn-service-gl-01.allawntech.com
-0.0.0.0 conn-service-in-03.allawnos.com
-0.0.0.0 conn-service-in-04.allawnos.com
-0.0.0.0 conn-service-in-05.allawnos.com
-0.0.0.0 conn-service-in-07.allawnos.com
-0.0.0.0 conn-service-in-08.allawnos.com
-0.0.0.0 conn-service-us-03.allawnos.com
-0.0.0.0 conn-service-us-04.allawnos.com
-0.0.0.0 conn-service-us-05.allawnos.com
-0.0.0.0 conn-service-us-07.allawnos.com
-0.0.0.0 conn-service-us-08.allawnos.com
 0.0.0.0 conn1.coloros.com
 0.0.0.0 conn2.coloros.com
 0.0.0.0 conn3.coloros.com
