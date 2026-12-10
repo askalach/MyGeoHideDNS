@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-12-08 11:31 UTC
+# Дата сборки: 2026-12-10 14:56 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -1003,7 +1003,6 @@
 0.0.0.0 appconf-ocs-us.heytapdl.com
 0.0.0.0 appconf-sgp.heytapdl.com
 0.0.0.0 appconf.heytapdownload.com
-0.0.0.0 applemediaservices.com
 0.0.0.0 applicationinsights.azure.com
 0.0.0.0 applicationinsights.microsoft.com
 0.0.0.0 appstore-trace-h5sdk.vivo.com.cn
