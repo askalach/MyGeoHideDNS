@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-12-13 14:00 UTC
+# Дата сборки: 2026-12-19 05:51 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -818,7 +818,6 @@
 0.0.0.0 11-c3.bigdata.ctc.neo.xiaomi.com
 0.0.0.0 3rdupgrade.pandora.xiaomi.com
 0.0.0.0 5-c3.bigdata.ctc.neo.xiaomi.com
-0.0.0.0 75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 0.0.0.0 a-ring-fallback.msedge.net
 0.0.0.0 a-ring.msedge.net
 0.0.0.0 a.hl.mi.com
@@ -1069,8 +1068,6 @@
 0.0.0.0 b-ring.msedge.net
 0.0.0.0 b2banalytics.samsungknox.com
 0.0.0.0 bat.bing.com
-0.0.0.0 bdapi-ads-in.heytapmobile.com
-0.0.0.0 bdapi-ads-sg.heytapmobile.com
 0.0.0.0 be.tv.global.mi.com
 0.0.0.0 beacon.shazam.com
 0.0.0.0 beacons.trafficmanager.net
@@ -1626,7 +1623,6 @@
 0.0.0.0 iadmoo.apple.com
 0.0.0.0 iadsdk.apple.com
 0.0.0.0 iadsdk.apple.com.akadns.net
-0.0.0.0 iadsdk.apple.com.edgekey.net
 0.0.0.0 iadworkbench.apple.com
 0.0.0.0 icosa-service-eu.allawnos.com
 0.0.0.0 icosa-service-fr-01.allawnos.com
@@ -1751,6 +1747,7 @@
 0.0.0.0 it.tv.global.mi.com
 0.0.0.0 js.cdn.applicationinsights.io
 0.0.0.0 js.monitor.azure.com
+0.0.0.0 js.monitor.azure.com.homeonair.net
 0.0.0.0 js0.cdn.applicationinsights.io
 0.0.0.0 js0.tst.applicationinsights.io
 0.0.0.0 js1.cdn.applicationinsights.io
@@ -1920,10 +1917,12 @@
 0.0.0.0 measure.microsoft.com
 0.0.0.0 measure.office.com
 0.0.0.0 measure.office.com.akamaized.net
+0.0.0.0 measure.office.com.homeonair.net
 0.0.0.0 measure.office.net
 0.0.0.0 measure.office.net.edgesuite.net
 0.0.0.0 measure.office.net.homeonair.net
 0.0.0.0 measure.office.net.intern.schreinereistumpf.de
+0.0.0.0 measure.office.net.wifi.microdoc.com
 0.0.0.0 media.pre.pandora.xiaomi.com
 0.0.0.0 metok.sys.miui.com
 0.0.0.0 metric.appex-rf.msn.com
@@ -2493,7 +2492,6 @@
 0.0.0.0 swiftanalyticsprod.servicebus.windows.net
 0.0.0.0 sys.intl.xiaomi.com
 0.0.0.0 sys.tv.india.xiaomi.com
-0.0.0.0 t-ring-fallback-s2.msedge.net
 0.0.0.0 t-ring-fallback.msedge.net
 0.0.0.0 t-ring-fallbacks1.msedge.net
 0.0.0.0 t-ring-s2.msedge.net
