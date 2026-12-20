@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-12-19 05:51 UTC
+# Дата сборки: 2026-12-20 05:48 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -2013,6 +2013,7 @@
 0.0.0.0 noc-visio-telemetry.officeapps.live.com
 0.0.0.0 notes-analytics-events.apple.com
 0.0.0.0 notice.game.xiaomi.com
+0.0.0.0 nr.mi.com
 0.0.0.0 o.xbox.com
 0.0.0.0 o2o.api.xiaomi.com
 0.0.0.0 o365diagtelemetry.trafficmanager.net
