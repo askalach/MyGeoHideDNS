@@ -1,5 +1,5 @@
 # Сгенерировано автоматически скриптом scripts/generate_hosts.py
-# Дата сборки: 2026-12-20 05:48 UTC
+# Дата сборки: 2026-12-26 06:53 UTC
 # Руками не править — изменения затрутся. Категории задаются в KEEP_CATEGORIES.
 #
 # Redirect-источник:
@@ -1921,7 +1921,6 @@
 0.0.0.0 measure.office.net
 0.0.0.0 measure.office.net.edgesuite.net
 0.0.0.0 measure.office.net.homeonair.net
-0.0.0.0 measure.office.net.intern.schreinereistumpf.de
 0.0.0.0 measure.office.net.wifi.microdoc.com
 0.0.0.0 media.pre.pandora.xiaomi.com
 0.0.0.0 metok.sys.miui.com
@@ -2016,7 +2015,6 @@
 0.0.0.0 nr.mi.com
 0.0.0.0 o.xbox.com
 0.0.0.0 o2o.api.xiaomi.com
-0.0.0.0 o365diagtelemetry.trafficmanager.net
 0.0.0.0 obus-cn.dc.heytapmobi.com
 0.0.0.0 obus-conf-cn.heytapmobi.com
 0.0.0.0 obus-conf-fr.heytapmobile.com
@@ -2089,7 +2087,6 @@
 0.0.0.0 outlookads.live.com
 0.0.0.0 oversea-nebula-in.heytapmobi.com
 0.0.0.0 oversea-nebula-sg.heytapmobi.com
-0.0.0.0 p.sec.miui.com
 0.0.0.0 p.www.xiaomi.com
 0.0.0.0 package.box.xiaomi.com
 0.0.0.0 package.cdn.pandora.xiaomi.com
